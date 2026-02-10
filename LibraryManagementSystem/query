@@ -1,0 +1,11 @@
+//Author_Tbl
+Create table Author_Tbl(Author_code Number(5) PRIMARY KEY , Author_name Varchar2(20) NotNull,contact_no Number(10));
+
+insert into Author_Tbl (Author_code , Author_name ,contact_no) Values(1,'Robin Sharma' , 8800799224);
+insert into Author_Tbl (Author_code , Author_name ,contact_no) Values(2,'R.K.Narayana' , 9971935000);
+insert into Author_Tbl (Author_code , Author_name ,contact_no) Values(3,'Paulo Coelho' , 1234567890);
+Commit;
+
+//Book_Tbl
+Create table Book_Tbl(ISBN Varchar2(10) PRIMARY KEY , Book_title Varchar2(20) Not null , Book_type Char(1) , Author_code Number(5) Not null , Book_cost Number(8,2) Not null);
+
